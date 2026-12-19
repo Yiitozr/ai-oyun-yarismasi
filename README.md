@@ -52,7 +52,9 @@ Her hafta iki yapay zekâ aynı prompt'la birer web oyunu yapıyor ve yarışıy
 
 ## Oyna
 
-Pages adresi kurulumdan sonra eklenecek.
+- Ana sayfa: https://yiitozr.github.io/ai-oyun-yarismasi/
+- Hafta 1 — ChatGPT: https://yiitozr.github.io/ai-oyun-yarismasi/hafta-1/chatgpt/
+- Hafta 1 — Gemini: https://yiitozr.github.io/ai-oyun-yarismasi/hafta-1/gemini/
 
 ## Yerelde test
 
